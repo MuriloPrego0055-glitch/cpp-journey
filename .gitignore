@@ -66,3 +66,9 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Executáveis gerados durante os estudos
+*.out
+*.exe
+/coddy-tech/**/01-hello-cpp
+/exercicios-extras/meu-nome
