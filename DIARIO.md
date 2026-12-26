@@ -19,7 +19,7 @@ descobertas e experiências com C++.
   Vou continuar estudando pelo coddy e mostrando a evolução por aqui 
 
 
-## Dia 001 — 26/12/2026
+## Dia 002 — 26/12/2026
 
 ### 📚 Conteúdo estudado
   Estudando sobre os comentarios no codigo
